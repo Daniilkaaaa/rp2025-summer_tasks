@@ -1,0 +1,480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib.tests\\point2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\point2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib.tests\\sphere3dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\sphere3dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib.tests\\triangle2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\triangle2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\datetimeinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\datetimeinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\meetingroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\meetingroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\meetingschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\meetingschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\accountbalancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\accountbalancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\datetimeintervaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\datetimeintervaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\meetingroomtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\meetingroomtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\meetingscheduletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\meetingscheduletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\phonenumbertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\phonenumbertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib\\point2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\point2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib\\sphere3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\sphere3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib\\triangle2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\triangle2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib.tests\\point3dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\point3dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\contactstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\contactstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib\\point3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\point3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\irese\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\8.0.0\\buildTransitive\\Microsoft.CodeAnalysis.NetAnalyzers.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\stringlib\\textutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|solutionrelative:task01\\stringlib\\textutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\stringlib\\stringlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|solutionrelative:task01\\stringlib\\stringlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\stringlib.tests\\textutiltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|solutionrelative:task01\\stringlib.tests\\textutiltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\stringlib.tests\\stringlib.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|solutionrelative:task01\\stringlib.tests\\stringlib.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib\\modellib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\modellib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\geometrylib\\geometrylib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\geometrylib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\irese\\downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\modellib.tests\\modellib.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\modellib.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MeetingSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\MeetingSchedule.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\MeetingSchedule.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\MeetingSchedule.cs",
+              "RelativeToolTip": "task03\\ModelLib\\MeetingSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:28:21.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MeetingRoom.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\MeetingRoom.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\MeetingRoom.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\MeetingRoom.cs",
+              "RelativeToolTip": "task03\\ModelLib\\MeetingRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:29:32.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DateTimeInterval.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\DateTimeInterval.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\DateTimeInterval.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\DateTimeInterval.cs",
+              "RelativeToolTip": "task03\\ModelLib\\DateTimeInterval.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:27:39.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\Contact.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\Contact.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\Contact.cs",
+              "RelativeToolTip": "task03\\ModelLib\\Contact.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:53:40.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountBalance.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\AccountBalance.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\AccountBalance.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\AccountBalance.cs",
+              "RelativeToolTip": "task03\\ModelLib\\AccountBalance.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:51:27.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Triangle2DTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Triangle2DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Triangle2DTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Triangle2DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Triangle2DTests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:39:29.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sphere3DTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Sphere3DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Sphere3DTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Sphere3DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Sphere3DTests.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T05:56:29.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Point2DTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:36:46.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\PhoneNumber.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\PhoneNumber.cs",
+              "RelativeToolTip": "task03\\ModelLib\\PhoneNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T06:38:55.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountBalanceTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwEcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T06:39:54.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DateTimeIntervalTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\DateTimeIntervalTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\DateTimeIntervalTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\DateTimeIntervalTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\DateTimeIntervalTests.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswIsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:35:45.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MeetingRoomTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\MeetingRoomTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\MeetingRoomTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\MeetingRoomTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\MeetingRoomTests.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAIwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:38:51.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MeetingScheduleTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\MeetingScheduleTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\MeetingScheduleTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\MeetingScheduleTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\MeetingScheduleTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T08:37:55.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PhoneNumberTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwCUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:17:33.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Point2D.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Point2D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Point2D.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Point2D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Point2D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:26:04.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Sphere3D.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Sphere3D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Sphere3D.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Sphere3D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Sphere3D.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:10:19.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Triangle2D.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Triangle2D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Triangle2D.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Triangle2D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Triangle2D.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:41:47.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Point3DTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Point3DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Point3DTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib.Tests\\Point3DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Point3DTests.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA3wH0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:11:57.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContactsTests.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\ContactsTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\ContactsTests.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\ContactsTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\ContactsTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T06:41:08.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Point3D.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Point3D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Point3D.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\Point3D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Point3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:09:02.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Microsoft.CodeAnalysis.NetAnalyzers.targets",
+              "DocumentMoniker": "C:\\Users\\irese\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\8.0.0\\buildTransitive\\Microsoft.CodeAnalysis.NetAnalyzers.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\8.0.0\\buildTransitive\\Microsoft.CodeAnalysis.NetAnalyzers.targets",
+              "ToolTip": "C:\\Users\\irese\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\8.0.0\\buildTransitive\\Microsoft.CodeAnalysis.NetAnalyzers.targets",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\8.0.0\\buildTransitive\\Microsoft.CodeAnalysis.NetAnalyzers.targets",
+              "ViewState": "AgIAAHUCAAAAAAAAAAAiwIcCAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-19T10:54:36.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TextUtil.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib\\TextUtil.cs",
+              "RelativeDocumentMoniker": "task01\\StringLib\\TextUtil.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib\\TextUtil.cs",
+              "RelativeToolTip": "task01\\StringLib\\TextUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:32:11.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TextUtilTest.cs",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib.Tests\\TextUtilTest.cs",
+              "RelativeDocumentMoniker": "task01\\StringLib.Tests\\TextUtilTest.cs",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib.Tests\\TextUtilTest.cs",
+              "RelativeToolTip": "task01\\StringLib.Tests\\TextUtilTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:32:53.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ModelLib.csproj",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\ModelLib.csproj",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\ModelLib.csproj",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib\\ModelLib.csproj",
+              "RelativeToolTip": "task03\\ModelLib\\ModelLib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T06:38:34.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GeometryLib.csproj",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\GeometryLib.csproj",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\GeometryLib.csproj",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task02\\GeometryLib\\GeometryLib.csproj",
+              "RelativeToolTip": "task02\\GeometryLib\\GeometryLib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T14:26:01.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StringLib.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib.Tests\\StringLib.Tests.csproj",
+              "RelativeDocumentMoniker": "task01\\StringLib.Tests\\StringLib.Tests.csproj",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib.Tests\\StringLib.Tests.csproj",
+              "RelativeToolTip": "task01\\StringLib.Tests\\StringLib.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-01T18:32:50.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StringLib.csproj",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib\\StringLib.csproj",
+              "RelativeDocumentMoniker": "task01\\StringLib\\StringLib.csproj",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task01\\StringLib\\StringLib.csproj",
+              "RelativeToolTip": "task01\\StringLib\\StringLib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-01T18:32:06.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ModelLib.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\ModelLib.Tests.csproj",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\ModelLib.Tests.csproj",
+              "ToolTip": "C:\\Users\\irese\\Downloads\\rp2025-summer_tasks-main\\rp2025-summer_tasks-main\\task03\\ModelLib.Tests\\ModelLib.Tests.csproj",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\ModelLib.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T06:39:52.501Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
